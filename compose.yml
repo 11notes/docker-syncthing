@@ -9,7 +9,7 @@ x-lockdown: &lockdown
 
 services:
   server:
-    image: "11notes/syncthing:2.1.7"
+    image: "11notes/syncthing:2.2.0"
     <<: *lockdown
     environment:
       TZ: "Europe/Zurich"
